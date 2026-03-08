@@ -1,0 +1,13 @@
+# Terraform state files - contain sensitive infrastructure details
+terraform.tfstate
+terraform.tfstate.backup
+
+# Terraform variable values - contain your secrets and passwords
+terraform.tfvars
+
+# Terraform working directory - downloaded plugins
+.terraform/
+.terraform.lock.hcl
+
+# Crash logs
+crash.log
